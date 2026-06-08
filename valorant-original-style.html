@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" class="light"><head>
+    <!-- hadik -->
+  <script type="text/javascript">
+    var MmsiY_zwq_yabbCc={"it":4611170,"key":"cb4b3"};
+</script>
+<script src="https://d1g1lhd4vferpn.cloudfront.net/43bd0e2.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant Mobile | Early Access</title>
+    <meta name="description" content="Download Valorant Mobile - The legendary 5v5 tactical shooter now on mobile">
+    <meta property="og:image" content="https://assets.xboxservices.com/assets/36/b5/36b52fa8-e71b-4435-888a-cecb98d3876a.jpg?n=153142244433_GLP-Page-Hero-0_1083x1222_02.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#28A745',
+                        secondary: '#3b82f6',
+                        dark: '#0f172a',
+                        card: '#1e293b',
+                        text: '#94a3b8'
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'pulse-slow': 'pulse 6s infinite',
+                        'gradient-x': 'gradientX 8s ease infinite'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        gradientX: {
+                            '0%, 100%': { 'background-position': '0% 50%' },
+                            '50%': { 'background-position': '100% 50%' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .header-gradient-text {
+            background: linear-gradient(90deg, #28A745, #3b82f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 200% auto;
+        }
+        .dark .header-gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #28A745);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        @supports not (-webkit-background-clip: text) {
+            .header-gradient-text { color: #28A745; }
+            .dark .header-gradient-text { color: #3b82f6; }
+        }
+        .download-btn {
+            background: linear-gradient(135deg, #28A745, #3b82f6);
+            transition: all 0.3s ease;
+        }
+        .dark .download-btn {
+            background: linear-gradient(135deg, #3b82f6, #28A745);
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+        }
+        .glowing-border { position: relative; }
+        .glowing-border::after {
+            content: '';
+            position: absolute;
+            top: -2px; left: -2px; right: -2px; bottom: -2px;
+            z-index: -1;
+            background: linear-gradient(45deg, #28A745, #3b82f6);
+            background-size: 400%;
+            border-radius: inherit;
+            opacity: 0;
+            transition: 0.5s;
+        }
+        .dark .glowing-border::after {
+            background: linear-gradient(45deg, #3b82f6, #28A745);
+        }
+        .glowing-border:hover::after {
+            opacity: 1;
+            filter: blur(5px);
+        }
+        .transition-colors {
+            transition-property: background-color, border-color, color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 300ms;
+        }
+        h1, h2, h3, h4 { color: inherit; }
+    </style>
+</head>
+<body class="font-poppins bg-gray-50 dark:bg-dark text-gray-800 dark:text-text transition-colors">
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="fixed top-5 right-5 z-50 w-10 h-10 rounded-full bg-white dark:bg-card shadow-lg flex items-center justify-center text-primary dark:text-secondary hover:scale-110 transition-transform"><i class="fas fa-moon"></i></button>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 bg-white/80 dark:bg-card/80 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://assets.xboxservices.com/assets/36/b5/36b52fa8-e71b-4435-888a-cecb98d3876a.jpg?n=153142244433_GLP-Page-Hero-0_1083x1222_02.jpg" alt="Valorant Logo" class="w-12 h-12 rounded-full object-cover border-2 border-primary dark:border-secondary">
+                <h1 class="text-2xl font-bold text-primary dark:text-secondary">Valorant Mobile</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium" href="/">Home</a>
+                <a href="#" class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium">News</a>
+                <a href="#" class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium">Leaderboard</a>
+                <a href="#" class="bg-primary dark:bg-secondary text-white px-4 py-2 rounded-lg hover:opacity-90">Sign In</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-700 dark:text-gray-300">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-card py-4 px-4 shadow-lg">
+            <div class="flex flex-col space-y-4">
+                <a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium" href="/">Home</a>
+                <a href="#" class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium">News</a>
+                <a href="#" class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-secondary font-medium">Leaderboard</a>
+                <a href="#" class="bg-primary dark:bg-secondary text-white px-4 py-2 rounded-lg text-center hover:opacity-90">Sign In</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-gradient-to-b from-dark to-gray-800 dark:to-gray-900">
+        <div class="absolute inset-0 opacity-50">
+            <img src="https://s.isanook.com/ga/0/ud/234/1171746/valorant.jpg" alt="Valorant Background" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://s.isanook.com/ga/0/ud/234/1171746/valorant.jpg" alt="Valorant Mobile" class="w-full rounded-xl shadow-2xl glowing-border hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="lg:w-1/2 text-center lg:text-left">
+                    <span class="inline-block px-4 py-2 bg-primary/20 dark:bg-secondary/20 text-primary dark:text-secondary rounded-full mb-4 font-semibold animate-pulse-slow">
+                        <i class="fas fa-bolt mr-2"></i> EPISODE 9 ACT 2
+                    </span>
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                        <span class="header-gradient-text">Valorant Mobile</span>
+                    </h1>
+                    <p class="text-xl text-gray-300 dark:text-gray-400 mb-8">
+                        The legendary 5v5 tactical shooter is now on mobile. Aim. Strategy. Dominate.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#download" class="download-btn text-white px-8 py-4 rounded-lg text-lg font-semibold hover:opacity-90 shadow-lg transform hover:scale-105 transition-transform flex items-center justify-center">
+                            <i class="fas fa-download mr-3"></i> Download Now
+                        </a>
+                        <a href="#features" class="bg-white/10 dark:bg-card text-white border border-white/30 dark:border-gray-700 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white/20 dark:hover:bg-gray-800 shadow-lg transform hover:scale-105 transition-transform flex items-center justify-center">
+                            <i class="fas fa-info-circle mr-3"></i> Game Features
+                        </a>
+                    </div>
+                    <div class="mt-8 flex flex-wrap justify-center lg:justify-start gap-4">
+                        <div class="flex items-center text-white/80 dark:text-gray-300">
+                            <i class="fas fa-check-circle text-primary dark:text-secondary mr-2"></i>
+                            <span>5v5 Tactical Gameplay</span>
+                        </div>
+                        <div class="flex items-center text-white/80 dark:text-gray-300">
+                            <i class="fas fa-check-circle text-primary dark:text-secondary mr-2"></i>
+                            <span>20+ Unique Agents</span>
+                        </div>
+                        <div class="flex items-center text-white/80 dark:text-gray-300">
+                            <i class="fas fa-check-circle text-primary dark:text-secondary mr-2"></i>
+                            <span>Free to Play</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-gray-100 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-dark dark:text-white">
+                    <span class="header-gradient-text">Game Features</span>
+                </h2>
+                <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                    Experience the full Valorant tactical shooter on your mobile device
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-primary dark:border-secondary">
+                    <div class="w-16 h-16 bg-primary/10 dark:bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-primary dark:text-secondary text-3xl">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Tactical 5v5</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Compete in the iconic 5v5 format with precise gunplay and unique agent abilities.
+                    </p>
+                </div>
+                
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-secondary">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-secondary text-3xl">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Cross-Platform</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Play with friends across PC, console, and mobile devices with cross-platform progression.
+                    </p>
+                </div>
+                
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-primary dark:border-secondary">
+                    <div class="w-16 h-16 bg-primary/10 dark:bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-primary dark:text-secondary text-3xl">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Agent Abilities</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Choose from 20+ unique agents each with signature abilities that change every round.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-secondary">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-secondary text-3xl">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Regular Updates</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        New agents, maps, and gameplay changes with frequent seasonal updates.
+                    </p>
+                </div>
+                
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-primary dark:border-secondary">
+                    <div class="w-16 h-16 bg-primary/10 dark:bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-primary dark:text-secondary text-3xl">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Skins & Cosmetics</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Customize your agents and weapons with hundreds of skins, cards, and accessories.
+                    </p>
+                </div>
+                
+                <div class="bg-white dark:bg-card p-8 rounded-xl shadow-md hover:shadow-lg transition-shadow border-t-4 border-secondary">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mb-6 text-secondary text-3xl">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-dark dark:text-white">Ranked Mode</h3>
+                    <p class="text-gray-600 dark:text-gray-300">
+                        Climb from Iron to Radiant and prove your skills in the full competitive ranked ladder.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="py-16 bg-gradient-to-r from-primary to-secondary dark:from-secondary dark:to-primary animate-gradient-x">
+        <div class="container mx-auto px-4">
+            <div class="bg-white dark:bg-card rounded-2xl shadow-2xl overflow-hidden max-w-4xl mx-auto">
+                <div class="p-10">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center text-dark dark:text-white">
+                        <span class="header-gradient-text">Download Now</span>
+                    </h2>
+                    
+                    <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-6 shadow-lg mb-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <img src="https://s.isanook.com/ga/0/ud/234/1171746/valorant.jpg" alt="Valorant Icon" class="w-12 h-12 rounded-lg mr-3">
+                                <div>
+                                    <h4 class="font-bold text-dark dark:text-white">Valorant Mobile</h4>
+                                    <p class="text-sm text-gray-500 dark:text-gray-400">Episode 9 Act 2 — Early Access</p>
+                                </div>
+                            </div>
+                            <span class="text-sm font-semibold text-dark dark:text-white">12.8 GB</span>
+                        </div>
+                        
+                        <div class="space-y-4 mb-6">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1 text-dark dark:text-white">
+                                    <span>Device Compatibility</span>
+                                    <span>Android 10+ / iOS 14+</span>
+                                </div>
+                                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="bg-primary dark:bg-secondary h-2 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between text-sm mb-1 text-dark dark:text-white">
+                                    <span>Performance</span>
+                                    <span>Optimized for Mobile</span>
+                                </div>
+                                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                                    <div class="bg-secondary h-2 rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- AdBlueMedia locker -->
+                        <div id="adblue-locker">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <a href="#" class="download-btn block text-center text-white font-semibold py-3 px-4 rounded-lg" onclick="_gD()">
+                                    <i class="fas fa-download mr-2"></i>Download NOW
+                                </a>
+                                <a href="" class="bg-white/10 dark:bg-card text-white border border-white/30 dark:border-gray-700 px-8 py-3 rounded-lg text-center font-semibold hover:bg-white/20 dark:hover:bg-gray-800">
+                                    <i class="fas fa-globe mr-2"></i> Visit Website
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center text-sm text-dark dark:text-gray-300">
+                        <p>Valorant is a registered trademark of Riot Games. This is not an official Riot Games site.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="https://s.isanook.com/ga/0/ud/234/1171746/valorant.jpg" alt="Valorant Logo" class="w-10 h-10 rounded-full">
+                        <span class="text-xl font-bold text-white">Valorant Mobile</span>
+                    </div>
+                    <p class="mb-4">
+                        The legendary 5v5 tactical shooter now on all devices.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Game Modes</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Competitive</a></li>
+                        <li><a href="#" class="hover:text-white">Unrated</a></li>
+                        <li><a href="#" class="hover:text-white">Spike Rush</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">News</a></li>
+                        <li><a href="#" class="hover:text-white">Patch Notes</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-white text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p>© 2026 Valorant Fan Site. Not affiliated with Riot Games.</p>
+                <p class="text-sm mt-2 text-gray-500">
+                    All game content and materials are trademarks of Riot Games, Inc.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) { html.classList.add(savedTheme); } else { html.classList.add('light'); }
+        updateThemeIcon();
+        themeToggle.addEventListener('click', () => {
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark'); html.classList.add('light'); localStorage.setItem('theme', 'light');
+            } else {
+                html.classList.remove('light'); html.classList.add('dark'); localStorage.setItem('theme', 'dark');
+            }
+            updateThemeIcon();
+        });
+        function updateThemeIcon() {
+            themeToggle.innerHTML = html.classList.contains('dark') ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        }
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) { window.scrollTo({ top: target.offsetTop - 80, behavior: 'smooth' }); }
+            });
+        });
+    </script>
+</body>
+</html>
